@@ -1,0 +1,16 @@
+README.md
+  h_b67b2291a59b63 14-15
+notes/eval-20260808-221524-B-1.md
+  h_b67b2291a59b63 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "89073a343285efd1e966e92be929cbd3ca2aed41",
+  "prompts": {},
+  "humans": {
+    "h_b67b2291a59b63": {
+      "author": "Minsu Lee <amond@amond.net>"
+    }
+  }
+}
