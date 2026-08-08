@@ -1,0 +1,1 @@
+- [amondnet/commit-push-pr-eval PR conventions](project-eval-repo-pr-conventions.md) — ready-by-default (non-chatbot-pf org), no PR template, no CI, nothing merged
