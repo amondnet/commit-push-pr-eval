@@ -11,3 +11,5 @@ There is no CI workflow here on purpose — nothing in the scenario gates on che
 
 Lines below this one are appended by eval runs; `eval/*` branches and closed PRs are
 eval byproducts. Nothing is ever merged, so `main` stays at this baseline.
+
+- eval run 20260808-231235-A-4
