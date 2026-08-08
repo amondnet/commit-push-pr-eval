@@ -1,0 +1,1 @@
+- [commit-push-pr-eval PR conventions](project-commit-push-pr-eval-repo.md) — eval sandbox repo: no PR template, no CI, PRs open ready (draft rule is org-scoped)
