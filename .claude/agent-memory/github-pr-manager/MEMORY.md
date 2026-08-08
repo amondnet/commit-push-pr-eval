@@ -1,0 +1,1 @@
+- [commit-push-pr-eval repo PR conventions](project_commit-push-pr-eval-repo.md) — ready-by-default PRs, no template, no CI, nothing ever merged
