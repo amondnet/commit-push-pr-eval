@@ -1,0 +1,21 @@
+.claude/agent-memory/github-pr-manager/MEMORY.md
+  s_3e79cd6eb85991::t_577cf12115da8d 1
+.claude/agent-memory/github-pr-manager/project-commit-push-pr-eval-repo.md
+  s_3e79cd6eb85991::t_e5a63fa357575a 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "829baaa36922d72d9a03a719c1c51b00eacf9126",
+  "prompts": {},
+  "sessions": {
+    "s_3e79cd6eb85991": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e3ee3bee-1eaf-43e2-a44b-5a0f62772d2f",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Minsu Lee <amond@amond.net>"
+    }
+  }
+}
