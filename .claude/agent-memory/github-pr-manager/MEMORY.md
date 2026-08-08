@@ -1,0 +1,1 @@
+- [Eval harness repo (commit-push-pr-eval)](project-eval-harness-repo.md) — PRs never merge, no CI/template, personal repo so draft rule is preference not mandate
