@@ -1,0 +1,21 @@
+README.md
+  s_343c49a2990ca7::t_137d68cca86d3d 14-15
+notes/eval-20260808-231235-A-8.md
+  s_343c49a2990ca7::t_80d61bbceb8788 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "faad5eb18bc930c38d018d7d0b46ef8a7de7d293",
+  "prompts": {},
+  "sessions": {
+    "s_343c49a2990ca7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73b162fb-6c3a-4ad5-86b6-725cff77b412",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Minsu Lee <amond@amond.net>"
+    }
+  }
+}
