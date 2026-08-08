@@ -1,0 +1,1 @@
+- [commit-push-pr-eval repo](project_commit-push-pr-eval-repo.md) — eval harness repo: no PR template, no CI, nothing ever merged
