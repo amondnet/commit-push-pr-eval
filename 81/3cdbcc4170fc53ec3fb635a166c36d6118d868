@@ -1,0 +1,21 @@
+README.md
+  s_966303e9addb5c::t_76ebe6d950093d 14-15
+notes/eval-20260808-230812-A-2.md
+  s_966303e9addb5c::t_2b5044e49287d1 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "813cdbcc4170fc53ec3fb635a166c36d6118d868",
+  "prompts": {},
+  "sessions": {
+    "s_966303e9addb5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f9302e7f-3854-4edb-91e6-f4433055999b",
+        "model": "unknown"
+      },
+      "human_author": "Minsu Lee <amond@amond.net>"
+    }
+  }
+}
