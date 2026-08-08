@@ -1,0 +1,1 @@
+- [Eval repo PR conventions](project-eval-repo-pr-conventions.md) — amondnet/commit-push-pr-eval: draft-first, no PR template, no CI to gate on
