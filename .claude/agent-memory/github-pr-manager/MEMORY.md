@@ -1,0 +1,1 @@
+- [commit-push-pr-eval repo PR conventions](repo-commit-push-pr-eval.md) — personal repo: ready PRs (no draft default), no PR template, no CI, no issues to link
